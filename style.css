@@ -1,0 +1,68 @@
+/* style.css */
+
+/* Reset e Fundamentos */
+:root {
+    --primary-color: #007bff; /* Azul para modernidade e confiança */
+    --secondary-color: #28a745; /* Verde para energia e saúde */
+    --text-dark: #333;
+    --text-light: #fff;
+    --bg-light: #f4f4f9;
+}
+
+/* Modo Alto Contraste (ativado via JS) */
+body.high-contrast {
+    --primary-color: #ffff00;
+    --secondary-color: #0000ff;
+    --text-dark: #000;
+    --text-light: #fff;
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+/* Tipografia e Foco */
+body {
+    font-family: 'Arial', sans-serif;
+    font-size: 100%; /* Base para controle com JS */
+}
+
+a:focus, button:focus {
+    outline: 3px solid var(--primary-color); /* Foco bem visível */
+    outline-offset: 2px;
+}
+
+/* Layout Moderno (Flexbox/Grid) e Responsividade */
+/* Exemplo de Hero Section com imagem de fundo e overlay */
+.hero {
+    background-image: url('caminho/para/imagem-adaptada.jpg');
+    background-size: cover;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--text-light);
+    position: relative;
+    /* Efeito moderno com um overlay escuro */
+}
+
+/* Grid para as videoaulas */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsivo por padrão */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Cards de vídeo com efeito hover e sombra (moderno) */
+.video-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
